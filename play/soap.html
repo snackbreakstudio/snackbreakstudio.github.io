@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cut your own photo · Snack Break Studio</title>
+<meta name="description" content="Pick a photo and watch a bar of soap get cut into 4,096 pieces that take on its colours, like in our videos. It runs in your browser; the photo is not uploaded.">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="play.css">
+</head>
+<body>
+<main class="toy">
+  <p class="crumb"><a href="./">← Try it yourself</a></p>
+  <h1>Cut your own photo</h1>
+  <p class="note"><strong>Your photo stays on this device.</strong> The cutting runs in this page; the photo is not uploaded or stored anywhere.</p>
+
+  <div class="counter" id="counter" aria-hidden="true"></div>
+  <div class="stage soap" id="stage">
+    <canvas id="canvas" role="img" aria-label="A bar of soap on a table, cut into a picture"></canvas>
+    <div class="overlay" id="start">
+      <label class="btn primary big">Choose a photo<input type="file" id="file" accept="image/*"></label>
+      <button class="btn" type="button" id="sample">Or use a sample picture</button>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn" type="button" id="replay" disabled>Replay</button>
+    <label class="btn" id="another" hidden>Another photo<input type="file" id="file2" accept="image/*"></label>
+    <button class="btn" type="button" id="save" disabled>Save image</button>
+    <button class="btn" type="button" id="sound" aria-pressed="true">Sound: on</button>
+  </div>
+  <p class="status" id="status" role="status"></p>
+  <p class="small">No sound? Check that your phone is not on silent.</p>
+
+  <h2>What happens</h2>
+  <p>The bar is cut in half both ways, again and again: 1 piece becomes 4, then 16, 64, 256, 1,024 and finally 4,096, after 126 cuts. Each piece takes the average colour of your photo over its square, so the picture gets sharper with every round. The first round is 2 slow cuts; the last is 64 cuts in under 4 seconds.</p>
+
+  <p class="made">Made with code: the soap, the knife, the flakes and the sound are computed in your browser while you watch, by a version of the program that renders our videos. Like the rest of this site, it was written with an AI assistant (Claude).</p>
+  <footer>
+    <a href="../">Snack Break Studio</a> · <a href="../privacy.html">Privacy policy</a> · No cookies, analytics or trackers.
+  </footer>
+</main>
+<script type="module" src="soap.js"></script>
+</body>
+</html>
