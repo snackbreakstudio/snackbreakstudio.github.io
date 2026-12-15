@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ring drop · Snack Break Studio</title>
+<meta name="description" content="Rings of balls drop onto a pad, each ring bounces at its own rate, and after one cycle they all land together again. Each ring plays a note when it lands. Set the rings, the cycle and the notes.">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="play.css">
+</head>
+<body>
+<main class="toy">
+  <p class="crumb"><a href="./">← Try it yourself</a></p>
+  <h1>Ring drop</h1>
+  <p class="note">Each ring bounces at its own pace and plays a note when it lands. After one cycle they all land together again.</p>
+
+  <div class="stage rings" id="stage">
+    <canvas id="canvas" role="img" aria-label="Rings of coloured balls bouncing on a round pad"></canvas>
+    <div class="overlay dark" id="start">
+      <button class="btn primary big" type="button" id="go">Drop the rings</button>
+      <p class="hint">With sound</p>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn" type="button" id="play">Play</button>
+    <button class="btn" type="button" id="sound" aria-pressed="true">Sound: on</button>
+  </div>
+  <p class="small" id="summary"></p>
+
+  <div class="settings">
+    <div class="field">
+      <label for="rings">Rings <output id="ringsOut" for="rings"></output></label>
+      <input type="range" id="rings" min="3" max="24" step="1" value="14">
+    </div>
+    <div class="field">
+      <label for="cycle">Cycle <output id="cycleOut" for="cycle"></output></label>
+      <input type="range" id="cycle" min="10" max="60" step="1" value="30">
+    </div>
+    <div class="field">
+      <label for="bounces">Slowest ring <output id="bouncesOut" for="bounces"></output></label>
+      <input type="range" id="bounces" min="3" max="16" step="1" value="10">
+    </div>
+    <div class="field">
+      <span class="label" id="fastLabel">Faster rings</span>
+      <div class="seg" role="group" aria-labelledby="fastLabel" data-key="fastIn">
+        <button type="button" data-v="true">Inside</button>
+        <button type="button" data-v="false">Outside</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="label" id="scaleLabel">Notes</span>
+      <div class="seg" role="group" aria-labelledby="scaleLabel" data-key="scaleName">
+        <button type="button" data-v="major pentatonic">Major</button>
+        <button type="button" data-v="minor pentatonic">Minor</button>
+        <button type="button" data-v="suspended pentatonic">Suspended</button>
+      </div>
+    </div>
+    <div class="field">
+      <span class="label" id="soundLabel">Instrument</span>
+      <div class="seg" role="group" aria-labelledby="soundLabel" data-key="sound">
+        <button type="button" data-v="marimba">Marimba</button>
+        <button type="button" data-v="pluck">Pluck</button>
+        <button type="button" data-v="mixed">Pluck and bell</button>
+      </div>
+    </div>
+    <div class="field wide">
+      <span class="label" id="colourLabel">Colours</span>
+      <div class="swatches" role="group" aria-labelledby="colourLabel" id="swatches"></div>
+    </div>
+    <label class="check"><input type="checkbox" id="loop"> Loop</label>
+  </div>
+  <p class="small">No sound? Check that your phone is not on silent.</p>
+
+  <h2>What happens</h2>
+  <p>On the first impact every ring lands at once. After that each ring keeps its own fixed rate: with the settings above, the slowest ring bounces a set number of times per cycle, the next ring one more, and so on. Because every ring fits a whole number of bounces into the cycle, they drift apart into cones and layers and then all land together again exactly one cycle after the first impact. This is the same idea as a pendulum wave. The notes come from a pentatonic scale, low on the outside and high in the middle.</p>
+
+  <p class="made">Made with code: every ball, shadow and note is computed in your browser while you watch, by a version of the program that renders our videos. Like the rest of this site, it was written with an AI assistant (Claude).</p>
+  <footer>
+    <a href="../">Snack Break Studio</a> · <a href="../privacy.html">Privacy policy</a> · No cookies, analytics or trackers.
+  </footer>
+</main>
+<script type="module" src="rings.js"></script>
+</body>
+</html>
