@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom loops | Snack Break Studio</title>
+<meta name="description" content="Looping simulation videos made for one brand, product or event, rendered from code in any size up to 4K.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+.lead { display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center; margin: 28px 0 8px; }
+.lead video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; background: #000; display: block; }
+.lead h2 { margin-top: 0; }
+.clips.three { grid-template-columns: repeat(3, 1fr); }
+.button { display: inline-block; background: var(--accent); color: #11131a; font-weight: 600; text-decoration: none; border-radius: 12px; padding: 12px 18px; }
+.button:hover { color: #11131a; outline: 2px solid #fff; }
+@media (max-width: 560px) { .lead { grid-template-columns: 1fr; } .lead video { max-width: 240px; } .clips.three { grid-template-columns: repeat(3, 1fr); } }
+</style>
+</head>
+<body>
+<main>
+  <header class="brand">
+    <img src="media/avatar-192.png" alt="">
+    <div>
+      <h1>Custom loops</h1>
+      <p><a href="index.html">Snack Break Studio</a></p>
+    </div>
+  </header>
+
+  <p>We make short looping videos for one brand, product or event. Each one is a physics or maths simulation drawn by code, so your colours, logo and format go in as numbers and can be changed without starting over.</p>
+
+  <div class="lead">
+    <video src="media/logo-marbles.mp4" poster="media/logo-marbles.jpg" autoplay muted loop playsinline title="One marble splits into 4,096 and forms a coffee cup logo"></video>
+    <div>
+      <h2>Your logo, built from marbles</h2>
+      <p>One marble drops, and every bounce doubles the count. After 12 bounces there are 4,096 marbles, and they settle into the logo. Then they fold back into one marble and it starts again.</p>
+      <p class="muted">The coffee cup is a logo we made up for this example. It is not a client.</p>
+    </div>
+  </div>
+
+  <h2>Other loops we already have</h2>
+  <div class="clips three" aria-label="Three example loops">
+    <video src="media/ring-green.mp4" poster="media/ring-green.jpg" autoplay muted loop playsinline title="Green rings of balls bouncing into a dome"></video>
+    <video src="media/ring-gold.mp4" poster="media/ring-gold.jpg" autoplay muted loop playsinline title="Gold rings of balls bouncing into a bowl"></video>
+    <video src="media/pendulum.mp4" poster="media/pendulum.jpg" autoplay muted loop playsinline title="Pendulum weights swinging in waves"></video>
+  </div>
+  <p class="muted">Two ring drops and a pendulum wave, shown here as short extracts. The full loops run about 30 seconds. More are on our <a href="https://www.youtube.com/@snackbreak.studio">YouTube channel</a>.</p>
+
+  <h2>What you get</h2>
+  <ul>
+    <li>A video whose last frame meets its first, for social posts, a shop screen or a stand at an event</li>
+    <li>MP4 in the size you need, up to 4K, with or without sound</li>
+    <li>Sound made from the simulation itself, so there is no music licence to arrange</li>
+    <li>A still image to approve before we render the final video</li>
+  </ul>
+
+  <h2>How to ask for one</h2>
+  <p>Send your logo or a link to the product, where the video will be shown, and when you need it. We reply with what we can make and a fixed price. You pay nothing until you have agreed to both.</p>
+  <p><a class="button" href="mailto:snackbreakstudio@proton.me?subject=Custom%20loop">Email snackbreakstudio@proton.me</a></p>
+
+  <h2>How it's made</h2>
+  <p>The simulations and the text on this page were written with an AI assistant (Claude). No AI image or video generators are used: every frame is drawn from the simulation's own numbers.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a> · This site has no cookies, analytics or trackers.
+  </footer>
+</main>
+</body>
+</html>
